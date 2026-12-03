@@ -5,6 +5,7 @@
 // @author       https://github.com/ruukulada
 // @namespace    https://github.com/ruukulada
 // @match        https://discord.com/*
+// @icon         https://www.google.com/s2/favicons?domain=discord.com
 // @license      MIT
 // @grant        none
 // @inject-into  content
