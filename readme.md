@@ -14,5 +14,4 @@
 
 | User Script | GreasyFork
 | --- | --- |
-| Swap x.com copy link | [`user.js`](https://greasyfork.org/en/scripts/479782-swap-x-com-copy-link) |
 | YouTube - Always Theater Mode | [`user.js`](https://greasyfork.org/en/scripts/10523-youtube-always-theater-mode) |
