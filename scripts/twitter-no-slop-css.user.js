@@ -1,4 +1,3 @@
-
 // ==UserScript==
 // @name         Twitter No Slop CSS
 // @version      1.5
